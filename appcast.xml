@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>DXPA Data Downloader</title>
+    <link>https://raw.githubusercontent.com/dhilipkumarbobba/DXPA-Data-Downloader-releases/main/appcast.xml</link>
+    <description>Most recent changes with links to updates</description>
+    <language>en</language>
+    <item>
+      <title>DXPA Data Downloader 1.2.0</title>
+      <sparkle:releaseNotesLink sparkle:signature="Jkl8uK9SkgMA9KGihIp3G/PXAySeP5Qr2faErqQakjKt/WHf7ggIbek8sksCPta4krl0wVVPTH6XTTsUP2DdCw==">https://raw.githubusercontent.com/dhilipkumarbobba/DXPA-Data-Downloader-releases/main/release-notes/1.2.0.md</sparkle:releaseNotesLink>
+      <pubDate>Mon, 30 Nov 2026 16:33:19 +05:30</pubDate>
+      <sparkle:version>1.2.0</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/dhilipkumarbobba/DXPA-Data-Downloader-releases/releases/download/v1.2.0/DXPADataDownloader-Setup-1.2.0.exe" sparkle:version="1.2.0" sparkle:shortVersionString="1.2.0" length="45134615" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:signature="NJaEHV5I9Oub5uVlV1whPX9Tq0x6yWLaSBwCAHLs0uc3oQvMpzZeIV05Ua90TZnPJd6FAoGtQsccLeTA0CZ2AA==" />
+    </item>
+  </channel>
+</rss>
