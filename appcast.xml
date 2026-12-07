@@ -6,12 +6,12 @@
     <description>Most recent changes with links to updates</description>
     <language>en</language>
     <item>
-      <title>DXPA Data Downloader 1.4.0</title>
-      <sparkle:releaseNotesLink sparkle:signature="6lRKDdDDkII42pO8HH8cvC5B78ikHp2Wyt+PSsrm/H8H67iGmw8Wuu+6trpT560j6rtV1d8CNNe9Nw7/1Cq1BA==">https://raw.githubusercontent.com/dhilipkumarbobba/DXPA-Data-Downloader-releases/main/release-notes/1.4.0.md</sparkle:releaseNotesLink>
-      <pubDate>Tue, 01 Dec 2026 01:04:08 +05:30</pubDate>
-      <sparkle:version>1.4.0</sparkle:version>
-      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/dhilipkumarbobba/DXPA-Data-Downloader-releases/releases/download/v1.4.0/DXPADataDownloader-Setup-1.4.0.exe" sparkle:version="1.4.0" sparkle:shortVersionString="1.4.0" length="36113871" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:signature="R6opQFEvQZJJ/HwFNC2IJMoAvCwG110wnH5IzDC0l3QLERMjldQouZF0NJ5PtsUn1gaGF5ztgvEP/uwgbj8bDQ==" />
+      <title>DXPA Data Downloader 1.5.0</title>
+      <sparkle:releaseNotesLink sparkle:signature="8dJk298zsTu7vt5LbXQBTkcc4i4bNGw4C6KNKxOgbVpVl9cbFJGg/Jr+RdMBmNHFVOUSEGbDdDXGC/e1g+qnCw==">https://raw.githubusercontent.com/dhilipkumarbobba/DXPA-Data-Downloader-releases/main/release-notes/1.5.0.md</sparkle:releaseNotesLink>
+      <pubDate>Mon, 07 Dec 2026 21:10:28 +05:30</pubDate>
+      <sparkle:version>1.5.0</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/dhilipkumarbobba/DXPA-Data-Downloader-releases/releases/download/v1.5.0/DXPADataDownloader-Setup-1.5.0.exe" sparkle:version="1.5.0" sparkle:shortVersionString="1.5.0" length="36137918" sparkle:os="windows" type="application/x-msdos-program" sparkle:criticalUpdate="false" sparkle:signature="nmdCJvdrgSPZC857iooX9Srb2449/8c/Z3SDGKOVzJd8n9NNKWoOHeEfbfZUnCM/k2EeqJe738EDpw9kxPl1AQ==" />
     </item>
   </channel>
 </rss>
